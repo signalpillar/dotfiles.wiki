@@ -20,3 +20,10 @@
 
 ### A2A
 [A2A](https://github.com/a2aproject/A2A) remains a more experimental protocol, focusing specifically on enabling seamless collaboration between different AI agents. A2A addresses the challenges of agents discovering each other's capabilities, negotiating task delegation, and coordinating complex workflows that span multiple specialized agents.
+
+## IDP
+* "Pinterest Unifies Engineering Tools with New Pinconsole Platform - InfoQ" [[https://www.infoq.com/news/2025/09/pinterest-pinconsole-unified-idp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design][on www.infoq.com]]
+* https://github.com/backstage/backstage
+
+## Design System
+* "Welcome to Gestalt - Gestalt" [on gestalt.pinterest.systems](https://gestalt.pinterest.systems/home)
