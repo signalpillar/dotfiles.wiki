@@ -1,7 +1,10 @@
+---
+
 # 41
 
 ## Secure API
 * "A modern approach to preventing CSRF in Go" [on simonwillison.net](https://simonwillison.net/2025/Oct/15/csrf-in-go/#atom-everything)
+---
 
 ## Architecture & Design
 * "Scaling Systems, Companies, and Careers with Suhail Patel - InfoQ" [on www.infoq.com](https://www.infoq.com/podcasts/scaling-systems-companies-careers/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design)
@@ -10,6 +13,7 @@
   * For your own professional development, as well as being more prepared to have those conversations about future needs, you need to understand new technologies. Attending conferences, such as QCon, allows you to hear from and have discussions with the innovators using the latest tech.
   * As you become a more senior software professional, share your knowledge and teach others. Incidents can be a great way of learning if you break down and explain your thought process and allow others to develop similar gut instincts.
   * At any level, being able to analyze software using first principles will always be necessary. This will be increasingly true to understand and debug something an AI has created.
+---
 
 ## AI
 * "How LinkedIn Built Enterprise Multi-Agent AI on Existing Messaging Infrastructure - InfoQ" [on www.infoq.com](https://www.infoq.com/news/2025/09/linkedin-multi-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design)
@@ -17,14 +21,39 @@
   * Observability and context engineering have become essential for debugging, continuous improvement, and delivering adaptive, personalized experiences.
     * The architecture implements a two-tier observability strategy addressing the unique challenges of debugging non-deterministic agent systems. Pre-production environments use [LangSmith](https://www.langchain.com/langsmith) for rich execution tracing and developer introspection, while production relies on [OpenTelemetry](https://opentelemetry.io/) for structured, privacy-compliant monitoring integrated with LinkedIn's existing observability stack. This hybrid approach enables developers to iterate quickly while maintaining enterprise-grade reliability and compliance.
   * Finally, adopting open protocols is critical to enabling interoperability and avoiding fragmentation as agent ecosystems grow.
+---
+
 ### MCP
+> Think of **MCP** like a USB-C port for AI applications, which captures the goal of uniform connectors with minimal client glue.
+
+"**Roadmap** - Model Context Protocol" [on modelcontextprotocol.io](https://modelcontextprotocol.io/development/roadmap)
+
+
+---
+
+### MCP Registry
+
+> **MCP Registry** — an open catalog and API for publicly available MCP servers
+
+* federated discovery rather than a single-walled list
+* Centralized discovery raises questions about curation, governance, and schema drift across public and private sub-registries.
+* MCP clients can query the registry API, filter by capability or policy, then install servers without copying manifests by hand
+
 * "Introducing the **MCP Registry** - InfoQ" [on www.infoq.com](https://www.infoq.com/news/2025/09/introducing-mcp-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Microservices)
+* "agentgateway/agentgateway: Next Generation Agentic Proxy for AI Agents and MCP servers" [on github.com](https://github.com/agentgateway/agentgateway)
+  * [ ] watch the intro video
+  * gentgateway offers a **single ingress** where platform teams can **enforce** authN/Z, rate limits, and request inspection across heterogeneous agent frameworks while emitting telemetry via OpenTelemetry.
+
+---
+
 ### A2A
 [A2A](https://github.com/a2aproject/A2A) remains a more experimental protocol, focusing specifically on enabling seamless collaboration between different AI agents. A2A addresses the challenges of agents discovering each other's capabilities, negotiating task delegation, and coordinating complex workflows that span multiple specialized agents.
+---
 
 ## IDP
 * "Pinterest Unifies Engineering Tools with New Pinconsole Platform - InfoQ" [[https://www.infoq.com/news/2025/09/pinterest-pinconsole-unified-idp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design][on www.infoq.com]]
 * https://github.com/backstage/backstage
+---
 
 ## Design System
 * "Welcome to Gestalt - Gestalt" [on gestalt.pinterest.systems](https://gestalt.pinterest.systems/home)
