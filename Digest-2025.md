@@ -59,7 +59,10 @@
 
 ### A2A
 
-[A2A](https://github.com/a2aproject/A2A) remains a more experimental protocol, focusing specifically on enabling seamless collaboration between different AI agents. A2A addresses the challenges of agents discovering each other's capabilities, negotiating task delegation, and coordinating complex workflows that span multiple specialized agents.
+[A2A](https://github.com/a2aproject/A2A)
+
+A2A remains a more experimental protocol, focusing specifically on enabling seamless collaboration between different AI agents. A2A addresses the challenges of agents discovering each other's capabilities, negotiating task delegation, and coordinating complex workflows that span multiple specialized agents.
+
 ---
 
 ## IDP
