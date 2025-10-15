@@ -57,3 +57,6 @@
 
 ## Design System
 * "Welcome to Gestalt - Gestalt" [on gestalt.pinterest.systems](https://gestalt.pinterest.systems/home)
+
+## Consumerism
+* "What I learned about KVMs and USB switches | The Art Of Not Asking Why" [on taonaw.com](https://taonaw.com/2025/09/18/what-i-learned-about-kvms.html)
