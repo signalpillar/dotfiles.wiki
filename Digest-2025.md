@@ -24,6 +24,9 @@
 > This runs counter to what many consider to be best practices in GraphQL, which is that GraphQL servers should be a thin layer over microservices that host the real business logic. We’ve created a serverless platform for hosting business logic, allowing our developers to focus on writing business logic rather than on operational issues.
 
 ## AI
+
+> [context engineering](https://www.thoughtworks.com/insights/podcasts/technology-podcasts/talking-context-engineering) — the art of structuring and routing context so models can reason effectively without overloading or drifting
+
 * "How LinkedIn Built Enterprise Multi-Agent AI on Existing Messaging Infrastructure - InfoQ" [on www.infoq.com](https://www.infoq.com/news/2025/09/linkedin-multi-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design)
   * Designing for human-in-the-loop control ensures trust and safety while enabling agents to operate autonomously when appropriate. 
   * Observability and context engineering have become essential for debugging, continuous improvement, and delivering adaptive, personalized experiences.
