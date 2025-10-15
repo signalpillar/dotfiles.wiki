@@ -13,6 +13,8 @@
   * For your own professional development, as well as being more prepared to have those conversations about future needs, you need to understand new technologies. Attending conferences, such as QCon, allows you to hear from and have discussions with the innovators using the latest tech.
   * As you become a more senior software professional, share your knowledge and teach others. Incidents can be a great way of learning if you break down and explain your thought process and allow others to develop similar gut instincts.
   * At any level, being able to analyze software using first principles will always be necessary. This will be increasingly true to understand and debug something an AI has created.
+
+* "Microservices rules H:7: Design loosely design-time coupled services - part 1" [on premium.microservices.io](https://premium.microservices.io/microservices-rules-7-design-loosely-design-time-coupled-services-part-1/)
 ---
 
 ## AI
