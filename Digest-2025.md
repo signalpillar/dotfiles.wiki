@@ -16,6 +16,11 @@
 
 * "Microservices rules H:7: Design loosely design-time coupled services - part 1" [on premium.microservices.io](https://premium.microservices.io/microservices-rules-7-design-loosely-design-time-coupled-services-part-1/)
 ---
+## GraphQL
+
+"Viaduct, Five Years On: Modernizing the Data-Oriented Service Mesh | by Adam Miskiewicz | The Airbnb Tech Blog | Sep, 2025 | Medium" [on medium.com](https://medium.com/airbnb-engineering/viaduct-five-years-on-modernizing-the-data-oriented-service-mesh-e66397c9e9a9)
+
+> This runs counter to what many consider to be best practices in GraphQL, which is that GraphQL servers should be a thin layer over microservices that host the real business logic. We’ve created a serverless platform for hosting business logic, allowing our developers to focus on writing business logic rather than on operational issues.
 
 ## AI
 * "How LinkedIn Built Enterprise Multi-Agent AI on Existing Messaging Infrastructure - InfoQ" [on www.infoq.com](https://www.infoq.com/news/2025/09/linkedin-multi-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Architecture+%26+Design)
