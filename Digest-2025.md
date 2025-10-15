@@ -15,6 +15,7 @@
   * At any level, being able to analyze software using first principles will always be necessary. This will be increasingly true to understand and debug something an AI has created.
 
 * "Microservices rules H:7: Design loosely design-time coupled services - part 1" [on premium.microservices.io](https://premium.microservices.io/microservices-rules-7-design-loosely-design-time-coupled-services-part-1/)
+* "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl" [on martinfowler.com](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html)
 ---
 ## GraphQL
 
