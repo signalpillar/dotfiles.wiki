@@ -17,7 +17,8 @@
   * Observability and context engineering have become essential for debugging, continuous improvement, and delivering adaptive, personalized experiences.
     * The architecture implements a two-tier observability strategy addressing the unique challenges of debugging non-deterministic agent systems. Pre-production environments use [LangSmith](https://www.langchain.com/langsmith) for rich execution tracing and developer introspection, while production relies on [OpenTelemetry](https://opentelemetry.io/) for structured, privacy-compliant monitoring integrated with LinkedIn's existing observability stack. This hybrid approach enables developers to iterate quickly while maintaining enterprise-grade reliability and compliance.
   * Finally, adopting open protocols is critical to enabling interoperability and avoiding fragmentation as agent ecosystems grow.
-
+### MCP
+* "Introducing the **MCP Registry** - InfoQ" [on www.infoq.com](https://www.infoq.com/news/2025/09/introducing-mcp-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Microservices)
 ### A2A
 [A2A](https://github.com/a2aproject/A2A) remains a more experimental protocol, focusing specifically on enabling seamless collaboration between different AI agents. A2A addresses the challenges of agents discovering each other's capabilities, negotiating task delegation, and coordinating complex workflows that span multiple specialized agents.
 
