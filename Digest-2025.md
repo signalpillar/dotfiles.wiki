@@ -39,10 +39,15 @@
     * The architecture implements a two-tier observability strategy addressing the unique challenges of debugging non-deterministic agent systems. Pre-production environments use [LangSmith](https://www.langchain.com/langsmith) for rich execution tracing and developer introspection, while production relies on [OpenTelemetry](https://opentelemetry.io/) for structured, privacy-compliant monitoring integrated with LinkedIn's existing observability stack. This hybrid approach enables developers to iterate quickly while maintaining enterprise-grade reliability and compliance.
   * Finally, adopting open protocols is critical to enabling interoperability and avoiding fragmentation as agent ecosystems grow.
 
+* "Why context engineering is like teaching AI to skip stones | Thoughtworks" [on www.thoughtworks.com](https://www.thoughtworks.com/insights/blog/generative-ai/why-context-engineering-is-like-teaching-AI-to-skip-stones)
+  * compliance-aware orchestration
 ### MCP
+
 > Think of **MCP** like a USB-C port for AI applications, which captures the goal of uniform connectors with minimal client glue.
 
 "**Roadmap** - Model Context Protocol" [on modelcontextprotocol.io](https://modelcontextprotocol.io/development/roadmap)
+
+* "Knowledge Graph Memory MCP Server by Anthropic | PulseMCP" [on www.pulsemcp.com](https://www.pulsemcp.com/servers/modelcontextprotocol-knowledge-graph-memory)
 
 ### MCP Registry
 
@@ -75,6 +80,7 @@ A2A remains a more experimental protocol, focusing specifically on enabling seam
 
 * "Welcome to Gestalt - Gestalt" [on gestalt.pinterest.systems](https://gestalt.pinterest.systems/home)
 ---
+
 ## Consumerism
 
 * "What I learned about KVMs and USB switches | The Art Of Not Asking Why" [on taonaw.com](https://taonaw.com/2025/09/18/what-i-learned-about-kvms.html)
