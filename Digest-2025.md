@@ -1,5 +1,8 @@
 ---
 
+# 44
+* Serialisation methods that implement object-capability RPC model: Cap'n Web.
+
 # 41
 
 ## Secure API
