@@ -1,4 +1,6 @@
 ---
+# 47
+* "Control structures in programming languages | Control structures in programming languages: from goto to algebraic effects" [on xavierleroy.org](https://xavierleroy.org/control-structures/)
 
 # 44
 * Serialisation methods that implement object-capability RPC model: Cap'n Web.
